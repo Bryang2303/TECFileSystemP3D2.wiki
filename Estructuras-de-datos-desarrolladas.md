@@ -1,1 +1,5 @@
-JUVSIVBIVOV
+## Arbol Heap / Structs
+Se utilizan estructuras Struc para la generación de nodos del Heap que contiene las frecuencias de cada uno de los caracteres en la accion del Algoritmo HUffman, así como también aquel que almacena la combinación binaria que representa un carácter especifico. Para las frecuencias de los caracteres, se utiliza una composición de char e int, la cual representa respectivamente cada caracter con su especifica frecuencia. Seguidamente, un segundo Heap es utilizado para la elaboración del árbol que representa la codificación de cada caracter. Cada nodo del mismo cuenta con sus métodos respectivos de movimiento a la izquierda (0) y derecha (1), esto para poder permitir la decodificación del mensaje Huffman.
+
+## Arrays
+Se utilizan estructuras de datos de crecimiento no dinamico
