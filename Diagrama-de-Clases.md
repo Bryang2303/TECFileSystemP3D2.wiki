@@ -1,1 +1,1 @@
-![](https://cdn.discordapp.com/attachments/830228960817840168/858025773676101712/proyecto_3.png)
+![](https://raw.githubusercontent.com/Bryang2303/TECFileSystemP3D2/master/proyecto%203.png)
